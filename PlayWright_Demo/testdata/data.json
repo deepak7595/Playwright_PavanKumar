@@ -1,0 +1,22 @@
+[
+    {
+        "email" : "johndee@gmail.com",
+        "password" : "deep123",
+        "validity" : "valid"
+    },
+    {
+        "email" : "johndee123@gmail.com",
+        "password" : "deep@123",
+        "validity" : "invalid"
+    },
+    {
+        "email" : "dee@gmail.com",
+        "password" : "d123",
+        "validity" : "invalid"
+    },
+    {
+        "email" : "",
+        "password" : "",
+        "validity" : "invalid"
+    }
+]

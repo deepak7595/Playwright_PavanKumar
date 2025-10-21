@@ -1,0 +1,13 @@
+{
+  "user": {
+    "name": "Deepak",
+    "Email": "Sample@gmail.com",
+    "password": "12345"
+  },
+
+  "admin": {
+    "name": "Deepak",
+    "Email": "Sample@gmail.com",
+    "password": "12345"
+  }
+}

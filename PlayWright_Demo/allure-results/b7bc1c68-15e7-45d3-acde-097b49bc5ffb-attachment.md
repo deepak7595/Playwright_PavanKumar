@@ -1,0 +1,60 @@
+# Page snapshot
+
+```yaml
+- navigation:
+  - link "PRODUCT STORE":
+    - /url: index.html
+    - img
+    - text: PRODUCT STORE
+  - list:
+    - listitem:
+      - link "Home (current)":
+        - /url: index.html
+    - listitem:
+      - link "Contact":
+        - /url: "#"
+    - listitem:
+      - link "About us":
+        - /url: "#"
+    - listitem:
+      - link "Cart":
+        - /url: cart.html
+    - listitem
+    - listitem:
+      - link "Log out":
+        - /url: "#"
+    - listitem:
+      - link "Welcome Deepak7595":
+        - /url: "#"
+    - listitem
+- list:
+  - listitem
+  - listitem
+  - listitem
+- link:
+  - /url: "#myCarousel-2"
+- link:
+  - /url: "#myCarousel-2"
+- heading "Iphone 6 32gb" [level=2]
+- separator
+- heading "$790 *includes tax" [level=3]
+- separator
+- list:
+  - listitem
+- strong: Product description
+- paragraph: It comes with 1GB of RAM. The phone packs 16GB of internal storage cannot be expanded. As far as the cameras are concerned, the Apple iPhone 6 packs a 8-megapixel primary camera on the rear and a 1.2-megapixel front shooter for selfies.
+- separator
+- link "Add to cart":
+  - /url: "#"
+- heading "About Us" [level=4]
+- paragraph: We believe performance needs to be validated at every stage of the software development cycle and our open source compatible, massively scalable platform makes that a reality.
+- heading "Get in Touch" [level=4]
+- paragraph: "Address: 2390 El Camino Real"
+- paragraph: "Phone: +440 123456"
+- paragraph: "Email: demo@blazemeter.com"
+- heading "PRODUCT STORE" [level=4]:
+  - img
+  - text: PRODUCT STORE
+- contentinfo:
+  - paragraph: Copyright © Product Store
+```

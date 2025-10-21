@@ -1,0 +1,8 @@
+textcontent() -> it helps to get the text from the single element.
+first().textcontent() -> give the first element from the group of element.
+last().textcontent() -> give the last element from the group of element.
+nth().textcontent() -> give the required element from the group of element. Index starts from 0.
+alltextcontents() -> it helps to get text from multiple elements, that will be stored in string of array. 
+count() -> will gives the number of elements stored in a variable
+toGreaterThan() -> helps to compare the count.
+toContain() --> helps to chekc the value present in the array.

@@ -1,0 +1,154 @@
+PlayWright Demo:
+----------------
+Playwright itself is framework.
+playwright installation is specific to the folders. if we create new project, then playwright installation should be performed again.
+
+1) Create one new folder. And open the folder in VS Code.
+2) Open Terminal and Execute the below comment
+
+npm init playwright@latest
+
+3) Select TypeScript -> Enter.
+4) Go with tests -> which is the folder, where testcases presents.
+
+5) if want we can add GitHub.
+6) Select true, for Install playwright browsers. -> This will install separate browsers for executions. 
+
+Some Important comments
+========================
+
+npx ==> Node package executor.
+npm ==> Node package manager.
+
+
+1) npx playwright test
+    Runs the end-to-end tests.
+
+2)  npx playwright test --ui
+    Starts the interactive UI mode.
+
+3)  npx playwright test --project=chromium
+    Runs the tests only on Desktop Chrome.
+
+4)  npx playwright test example
+    Runs the tests in a specific file.
+
+5)  npx playwright test --debug
+    Runs the tests in debug mode.
+
+6) npx playwright codegen
+    Auto generate tests with Codegen.
+
+
+We suggest that you begin by typing:
+
+    npx playwright test
+
+7) In the folder structure, under node_Modules -> @playwright\test   ==> where all the packages are installed.
+
+8) Inside the tests folder, where we should create our testcases. 
+
+9) if we create any new testcase files, that file extension should be always, filename.specs.ts
+
+10) Playwright.config.ts folder, its the important file. 
+
+Browser configurations -> By default it has 3 browsers. Here it call it as "Workers". 
+if we want we can disable the browsers.
+Worker points out one browser instance.
+
+	testdir: => where testcases presents
+	fullParallel => For parallel run
+
+11) Package.json -> Its kind of pom.xml -> where we add the dependencies. 
+
+
+
+Create new file: 
+----------------
+
+Two things always remember,
+Test and expect. ==> These are build in functions available in Playwright. Playwright its a modules.
+Those two will be imported.
+
+
+import {test,expect} from "@playwright/test"'
+
+	@playwright/test -> importing from the package
+
+test()--> function --> it takes two parameterz.
+
+1) title of the function -> Should either starts with verify, check and test {some meaningful content}
+2) Arrow function or any other functions
+
+
+
+Async and Awaits are important for all the tests.
+It should be defined. 
+
+To run testcases, we have to use,
+
+npx playwright test.  ==> but this will run all the existing testcases in tests folder.
+
+So specify the file name, explicitly. 
+npx playwright test filename.spec.ts
+
+Default "HTML" report will be generated automatically.
+or else, we can check see the report through by executing the command. "npx playwright show-report"
+
+or else, open the local host in browser to view report. "http://localhost:9323/"
+
+and all the reports stored under "test-results" folder.
+
+
+To limit browser execution:
+---------------------------
+
+Though the browsers are configured. we can limit the browser.
+
+npx playwright test filename.spec.ts --project=browserName 
+
+
+Two run multiple files, we have to specify the filenames.
+
+npx playwright test filename1.spec.ts filename2.spec.ts 
+
+provide space inbetween 2 files. 
+
+To run tests based on the descriptions, we have to specify the commands as,
+
+npx playwright test -g "descriptionName"
+
+---> g refers GLOBAL.
+
+To run the tests, in UI mode: 
+==============================
+
+npx playwright test --ui
+
+To debug:
+========
+npx playwright test --debug
+
+
+
+
+Session: 2
+===========
+
+
+Locators: 
+--------
+Auto-wait and retry ability's are central point of playwright.
+
+Priority order:
+-----------------
+
+Playwright built in locator
+CSS locator
+Xpath 
+
+
+
+
+
+

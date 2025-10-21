@@ -1,0 +1,28 @@
+{
+  "name": "playwright_deepak",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "set up": "evershop install",
+    "build": "evershop build",
+    "start": "evershop start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.1"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "@evershop/evershop": "^2.0.1",
+    "playwright": "^1.54.2",
+    "playwright-core": "^1.54.2",
+    "undici-types": "^7.10.0"
+  }
+}

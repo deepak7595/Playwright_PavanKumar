@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="10.335013">
+<testsuite name="POMTest.spec.ts" timestamp="2025-10-15T04:13:28.220Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.798" errors="0">
+<testcase name="user login and add product" classname="POMTest.spec.ts" time="6.798">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7155","search test","chromium","Mon Oct 13 09:14:19 IST 2025","passed","Mon Oct 13 09:14:26 IST 2025","","Allure.spec.ts","",""
+"","6144","logotest","chromium","Mon Oct 13 09:14:03 IST 2025","passed","Mon Oct 13 09:14:09 IST 2025","","Allure.spec.ts","",""
+"","4887","title test","chromium","Mon Oct 13 09:14:13 IST 2025","failed","Mon Oct 13 09:14:18 IST 2025","","Allure.spec.ts","",""

@@ -1,0 +1,25 @@
+Step 1: Create one folder. Open the folder from VS Code.
+Step 2: Install required dependencies.
+Step 3: Create folders and files based on project
+Step 4: Create Page Object Model and create the constructor and actions.
+Step 5: Create BeforeEach and After Each hooks and Actual Tests.
+Step 6: Set the object creations globally. And use the steps vise-verse.  
+Step 7: One test is ready, execute and check whether is successfully running. if its run, check the Allure report by using the command in PDF.
+Step 8: if its failed to give report, install java version and set the environment and try allure report. 
+Step 9 : Set the parallel execution. if we set is as True. and make sure, we set the workers more than 1. 
+Step 10: Add scripts To Package.json file. We can customize the combination. 
+	This is the will we run from CI/CD and everywhere. 
+
+"scripts": {
+"test:master": "playwright test --grep @master",
+"test:sanity": "playwright test --grep @sanity",
+"test:regression": "playwright test --grep @regression",
+"test:datadriven": "playwright test --grep @datadriven",
+"test:master:headed": "playwright test --grep @master --headed",
+"test:sanity:debug": "playwright test --grep @sanity --debug"
+}
+
+
+Step 11: To run, we simply mention, Key words.
+ex: npm run test:sanity
+
